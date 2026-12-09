@@ -132,6 +132,8 @@ For more information on how to get PDFs of electoral rolls, see https://github.c
 
 The scripts are released under the [MIT License](https://opensource.org/licenses/MIT).
 
+<!-- adjacent:start -->
+
 ## 🔗 Adjacent Repositories
 
 - [in-rolls/electoral_rolls_parse_unsearchable](https://github.com/in-rolls/electoral_rolls_parse_unsearchable) — Parse Unsearchable Electoral Rolls
@@ -139,3 +141,5 @@ The scripts are released under the [MIT License](https://opensource.org/licenses
 - [in-rolls/electoral_rolls_up_2023](https://github.com/in-rolls/electoral_rolls_up_2023) — Uttar Pradesh Electoral Rolls 2023
 - [in-rolls/upnaam](https://github.com/in-rolls/upnaam) — Resolve surnames in parsed Indian electoral rolls with explicit evidence and abstention
 - [in-rolls/electoral_rolls_ocr_google_vision](https://github.com/in-rolls/electoral_rolls_ocr_google_vision) — Using Google Vision API to Get Text From (Unreadable) Electoral Rolls
+
+<!-- adjacent:end -->
